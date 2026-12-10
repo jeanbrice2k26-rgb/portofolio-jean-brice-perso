@@ -1,168 +1,82 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Présentation de l'épreuve E6 du BTS SIO option SISR et espace de présentation des réalisations professionnelles.">
-  <title>DJEDJE JEAN BRICE EMMANUEL | Épreuve E6</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="ameliorations.css">
-  <style>
-    .exam-page{background:#f4ebdd;color:#26364a}
-    .exam-hero{padding:76px 0 62px;background:linear-gradient(120deg,#17283b,#26364a 70%,#35564f);color:#f8f4ed}
-    .exam-hero .container{max-width:1180px}
-    .exam-kicker{display:inline-flex;gap:9px;align-items:center;padding:7px 13px;border:1px solid #e8ddc855;border-radius:999px;color:#e8ddc8;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
-    .exam-hero h1{max-width:820px;margin:20px 0 15px;color:#fff;font-size:clamp(2.4rem,5vw,4rem);line-height:1.08}
-    .exam-hero p{max-width:780px;margin:0;color:#e3e7e5;font-size:1.06rem}
-    .exam-hero .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}
-    .exam-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:999px;text-decoration:none;font-weight:700;transition:.2s}
-    .exam-btn-primary{background:#e8ddc8;color:#26364a;border:1px solid #e8ddc8}
-    .exam-btn-secondary{color:#f8f4ed;border:1px solid #e8ddc8aa}
-    .exam-btn:hover{transform:translateY(-2px);filter:brightness(1.04)}
-    .exam-section{padding:66px 0}
-    .exam-section.alt{background:#fffaf2}
-    .exam-section h2{margin:0 0 12px;color:#26364a;font-size:clamp(1.7rem,3vw,2.3rem)}
-    .exam-lead{max-width:820px;margin:0 0 28px;color:#5d625f}
-    .exam-intro-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:stretch}
-    .exam-panel{padding:27px;border:1px solid #d8cbb5;border-radius:18px;background:#fff;box-shadow:0 12px 30px #26364a12}
-    .exam-panel h3{margin:0 0 10px;color:#26364a;font-size:1.2rem}
-    .exam-panel p{margin:0;color:#5d625f}
-    .exam-side{background:linear-gradient(145deg,#26364a,#17283b);color:#f8f4ed;border-color:#26364a}
-    .exam-side h3{color:#e8ddc8}
-    .exam-side p{color:#e0e5e6}
-    .exam-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-    .exam-tags span{padding:6px 11px;border-radius:999px;background:#e8ddc8;color:#26364a;font-size:.8rem;font-weight:700}
-    .exam-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:30px}
-    .exam-card-custom{display:flex;flex-direction:column;min-height:300px;padding:27px;border:1px solid #d8cbb5;border-radius:17px;background:#fff;box-shadow:0 12px 28px #26364a10}
-    .exam-card-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
-    .exam-card-icon{display:grid;place-items:center;width:46px;height:46px;border-radius:13px;background:#e8ddc8;color:#26364a;font-size:1.15rem;font-weight:800}
-    .exam-status{padding:6px 10px;border-radius:999px;background:#edf2ed;color:#52796f;font-size:.75rem;font-weight:800}
-    .exam-card-custom h3{margin:0 0 10px;color:#26364a;font-size:1.18rem}
-    .exam-card-custom p{margin:0;color:#5d625f;font-size:.94rem}
-    .exam-card-custom ul{margin:17px 0 0;padding-left:19px;color:#5d625f;font-size:.9rem}
-    .exam-card-custom li{padding:3px 0}
-    .exam-card-custom small{display:inline-block;margin-top:auto;padding-top:20px;color:#52796f;font-weight:750}
-    .method-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
-    .method-step{padding:19px;border:1px solid #d8cbb5;border-radius:13px;background:#fff}
-    .method-step b{display:block;margin-bottom:7px;color:#b08d57;font-size:.8rem;letter-spacing:.08em}
-    .method-step h3{margin:0 0 6px;color:#26364a;font-size:1rem}
-    .method-step p{margin:0;color:#5d625f;font-size:.87rem}
-    .exam-note{margin-top:24px;padding:17px 20px;border-left:4px solid #b08d57;border-radius:9px;background:#efe5d4;color:#4e514f}
-    .exam-note strong{color:#26364a}
-    .exam-card-custom{gap:12px}
-    .exam-card-custom .exam-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:3px}
-    .exam-card-custom .exam-tags span{padding:5px 9px;border-radius:999px;background:#e8ddc8;color:#26364a;font-size:.75rem;font-weight:700}
-    .case-link{display:inline-flex;align-self:flex-start;margin-top:auto;padding-top:10px;color:#52796f;font-weight:800;text-decoration:none}
-    .case-link:hover{text-decoration:underline}
-    .exam-card-custom p+p{margin-top:0}
-    .exam-card-custom ul{margin:4px 0 0;padding-left:19px;color:#5d625f;font-size:.9rem}
-    .exam-card-custom li{padding:3px 0}
-    @media(max-width:600px){.exam-cards{grid-template-columns:1fr}}
-    @media(max-width:850px){.exam-intro-grid{grid-template-columns:1fr}.method-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-    @media(max-width:600px){.exam-hero{padding:54px 0 46px}.exam-section{padding:48px 0}.exam-cards,.method-grid{grid-template-columns:1fr}.exam-panel,.exam-card-custom{padding:21px}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Présentation des deux réalisations professionnelles de l'épreuve E6 du BTS SIO SISR.">
+<title>DJEDJE JEAN BRICE EMMANUEL | Épreuve E6</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="ameliorations.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/feather-icons"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{primary:'#0066CC',secondary:'#00A651',accent:'#FF6B35',dark:'#1A1A2E',light:'#F8F9FA'}}}};
+</script>
+<style>
+.exam-reference{background:#f8f9fa;color:#1A1A2E;min-height:100vh}
+.exam-reference .ref-header{position:sticky;top:0;z-index:50;background:rgba(26,26,46,.97);backdrop-filter:blur(10px);box-shadow:0 8px 24px #0002}
+.exam-reference .ref-nav{max-width:1200px;margin:auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.exam-reference .ref-brand{color:white;font-size:1.25rem;font-weight:800;text-decoration:none}
+.exam-reference .ref-brand span{color:#0066CC}
+.exam-reference .ref-links{display:flex;gap:24px;flex-wrap:wrap}
+.exam-reference .ref-links a{color:white;text-decoration:none;font-weight:600}
+.exam-reference .ref-links a:hover{color:#00A651}
+.exam-reference .mobile-toggle{display:none;background:none;border:0;color:white;font-size:1.7rem}
+.exam-reference .ref-mobile{display:none;padding:8px 20px 16px;text-align:center}
+.exam-reference .ref-mobile a{display:block;color:white;padding:9px;text-decoration:none}
+.exam-reference .ref-wrap{max-width:1200px;margin:auto;padding:36px 24px 70px}
+.exam-reference .intro-panel{background:white;border-radius:16px;padding:34px;border-left:5px solid #0066CC;box-shadow:0 8px 24px #0000000c;margin-bottom:42px}
+.exam-reference .intro-panel h1{font-size:clamp(2rem,4vw,3rem);font-weight:850;text-align:center;color:#1A1A2E;margin:0 0 24px}
+.exam-reference .intro-panel p{font-size:1.04rem;line-height:1.8}
+.exam-reference .objective{max-width:780px;margin:26px auto 0;background:#F8F9FA;border-radius:12px;padding:22px}
+.exam-reference .objective h3{color:#0066CC;font-weight:800;font-size:1.1rem;margin-bottom:10px}
+.exam-reference .section-heading{text-align:center;font-size:clamp(1.7rem,3vw,2.4rem);font-weight:850;color:#0066CC;margin:44px 0 28px}
+.exam-reference .project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-bottom:42px}
+.exam-reference .project-card{background:white;border-radius:14px;overflow:hidden;box-shadow:0 8px 22px #00000014;border:1px solid #e8edf2;transition:transform .25s,box-shadow .25s}
+.exam-reference .project-card:hover{transform:translateY(-5px);box-shadow:0 16px 32px #0002}
+.exam-reference .project-photo{height:210px;background:#1A1A2E;overflow:hidden}
+.exam-reference .project-photo img{width:100%;height:100%;object-fit:cover}
+.exam-reference .project-body{padding:24px}
+.exam-reference .project-kicker{font-size:.76rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#0066CC}
+.exam-reference .project-body h3{font-size:1.18rem;line-height:1.4;font-weight:800;margin:8px 0 12px;color:#1A1A2E}
+.exam-reference .project-body p{font-size:.92rem;color:#596575;line-height:1.65;margin-bottom:16px}
+.exam-reference .tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.exam-reference .tags span{background:#eef2f6;color:#344054;padding:5px 9px;border-radius:5px;font-size:.76rem;font-weight:650}
+.exam-reference .project-links{display:flex;flex-wrap:wrap;gap:12px}
+.exam-reference .project-links a,.download-link{color:#0066CC;font-weight:750;text-decoration:none}
+.exam-reference .project-links a:hover,.download-link:hover{text-decoration:underline}
+.exam-reference .download-panel{background:#1A1A2E;color:white;padding:22px;border-radius:12px;text-align:center;margin:26px auto 36px;max-width:850px}
+.exam-reference .download-panel a{display:inline-flex;align-items:center;justify-content:center;gap:10px;margin-top:12px;background:#0066CC;color:white;padding:12px 22px;border-radius:9px;font-weight:750;text-decoration:none}
+.exam-reference .ref-footer{background:#1A1A2E;color:white;text-align:center;padding:26px 16px}
+.exam-reference .ref-footer p{margin:4px}
+@media(max-width:760px){.exam-reference .ref-links{display:none}.exam-reference .mobile-toggle{display:block}.exam-reference .ref-nav{padding:14px 18px}.exam-reference .ref-wrap{padding:22px 14px 50px}.exam-reference .intro-panel{padding:24px 18px}.exam-reference .project-grid{grid-template-columns:1fr;gap:20px}.exam-reference .project-photo{height:190px}.exam-reference .ref-mobile.open{display:block}}
+@media(prefers-reduced-motion:reduce){.exam-reference .project-card{transition:none}.exam-reference .project-card:hover{transform:none}}
+</style>
 </head>
-<body class="exam-page">
-  <header>
-    <nav class="container" aria-label="Navigation principale">
-      <a class="brand" href="index.html">DJEDJE JEAN BRICE EMMANUEL <span>BTS SIO SISR</span></a>
-      <ul>
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="epreuve5.html">Épreuve 5</a></li>
-        <li><a href="epreuve6.html" aria-current="page">Épreuve 6</a></li>
-        <li><a href="entreprise.html">Entreprise</a></li>
-        <li><a href="veille-technologique.html">Veille technologique</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <section class="exam-hero">
-      <div class="container">
-        <span class="exam-kicker">BTS SIO · Option SISR · Session 2025–2026</span>
-        <h1>Épreuve E6</h1>
-        <p>Cybersécurité des services informatiques : un espace consacré à la présentation des réalisations liées à l'administration, à l'évolution et à la sécurisation des infrastructures systèmes et réseaux.</p>
-        <div class="hero-actions">
-          <a class="exam-btn exam-btn-primary" href="#realisations">Découvrir les réalisations <span aria-hidden="true">↓</span></a>
-          <a class="exam-btn exam-btn-secondary" href="#methode">Voir la structure des fiches</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="exam-section">
-      <div class="container">
-        <div class="section-label">Présentation de l'épreuve</div>
-        <h2>Administration et cybersécurité des infrastructures</h2>
-        <p class="exam-lead">L'épreuve E6 met en valeur la capacité à intervenir sur une infrastructure informatique, à analyser les risques et à mettre en œuvre des mesures adaptées pour assurer la disponibilité, l'intégrité et la confidentialité des services.</p>
-        <div class="exam-intro-grid">
-          <article class="exam-panel">
-            <h3>Objectif de la présentation</h3>
-            <p>Expliquer le contexte technique, le besoin identifié, les choix réalisés, les étapes de mise en œuvre et les contrôles effectués. Chaque réalisation devra être accompagnée de documents ou de captures permettant au jury de comprendre et de vérifier le travail présenté.</p>
-          </article>
-          <aside class="exam-panel exam-side">
-            <h3>Axes de compétences SISR</h3>
-            <p>Les réalisations peuvent s'articuler autour de l'administration des systèmes, des réseaux, de la sécurisation des accès et de la continuité des services.</p>
-            <div class="exam-tags"><span>Systèmes</span><span>Réseaux</span><span>Sécurité</span><span>Supervision</span></div>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <section class="exam-section alt" id="realisations">
-      <div class="container">
-        <div class="section-label">Réalisations consultées</div>
-        <h2>Deux réalisations E6 présentées dans le portfolio de référence</h2>
-        <p class="exam-lead">Les deux études de cas ci-dessous reprennent les projets E6 visibles dans le portfolio de l'étudiant de deuxième année. Elles détaillent les besoins, les solutions techniques et les objectifs de validation décrits dans ses fiches.</p>
-        <div class="exam-note"><strong>Attribution :</strong> ces deux réalisations ont été conçues et documentées par Ajay Muthu Kumar dans le cadre de son dossier StadiumCompany. Elles sont affichées ici comme exemples externes de référence, et non comme des réalisations personnelles de DJEDJE JEAN BRICE EMMANUEL.</div>
-        <div class="exam-cards">
-          <article class="exam-card-custom">
-            <div class="exam-card-top"><div class="exam-card-icon">01</div><span class="exam-status">Étude de cas externe</span></div>
-            <h3>Mise en œuvre d'une infrastructure réseau et système sécurisée pour le service restauration de StadiumCompany</h3>
-            <p><strong>Contexte :</strong> le service restauration utilise des tablettes sans fil pour la prise de commande. L'infrastructure doit permettre l'accès aux menus et au logiciel de caisse tout en isolant les flux sensibles.</p>
-            <p><strong>Objectifs techniques :</strong> structurer les accès réseau, protéger les communications, encadrer les droits utilisateurs et contribuer à la conformité des flux de paiement avec les exigences PCI-DSS.</p>
-            <ul>
-              <li>Équipements réseau Cisco et réseau Wi-Fi (AIR-CAP3502I).</li>
-              <li>Gestion des comptes avec Active Directory.</li>
-              <li>Application de stratégies de sécurité par GPO.</li>
-              <li>Séparation des flux et contrôle des accès au service.</li>
-            </ul>
-            <div class="exam-tags"><span>Cisco</span><span>Active Directory</span><span>GPO</span><span>Wi-Fi</span><span>PCI-DSS</span></div>
-            <a class="case-link" href="https://github.com/ajay-muthukumar/portfolio-Ajay/blob/main/BTS_SIO_E6_R%C3%A9alisation_1%20-%20Ajay%20MUTHU%20KUMAR.pdf" target="_blank" rel="noopener">Consulter la fiche de réalisation originale ↗</a><a class="case-link" href="cahiers-des-charges/e6-restauration-securisation.html">Consulter le cahier des charges adapté ↗</a>
-          </article>
-          <article class="exam-card-custom">
-            <div class="exam-card-top"><div class="exam-card-icon">02</div><span class="exam-status">Étude de cas externe</span></div>
-            <h3>Optimisation de la gestion de parc et de la disponibilité des services métier de StadiumCompany</h3>
-            <p><strong>Contexte :</strong> les terminaux de commande et les caisses (POS) doivent être inventoriés et suivis. La disponibilité du réseau Wi-Fi est importante pour assurer la continuité de l'activité du restaurant.</p>
-            <p><strong>Objectifs techniques :</strong> centraliser les informations du parc, suivre les équipements et détecter rapidement les incidents pouvant affecter les services métier.</p>
-            <ul>
-              <li>Gestion de parc et suivi des équipements avec GLPI.</li>
-              <li>Supervision de l'infrastructure et des services avec Nagios.</li>
-              <li>Gestion centralisée des comptes via Active Directory.</li>
-              <li>Prise en compte de la messagerie et des services Zimbra.</li>
-            </ul>
-            <div class="exam-tags"><span>Nagios</span><span>GLPI</span><span>Active Directory</span><span>Zimbra</span></div>
-            <a class="case-link" href="https://github.com/ajay-muthukumar/portfolio-Ajay/blob/main/BTS_SIO_E6_R%C3%A9alisation_2%20-%20Ajay%20MUTHU%20KUMAR.pdf" target="_blank" rel="noopener">Consulter la fiche de réalisation originale ↗</a><a class="case-link" href="cahiers-des-charges/e6-parc-disponibilite.html">Consulter le cahier des charges adapté ↗</a>
-          </article>
-        </div>
-        <div class="exam-note"><strong>Structure de lecture d'une réalisation :</strong> contexte et besoin, architecture technique, choix des solutions, étapes de mise en œuvre, tests de fonctionnement et preuves. Les fiches originales restent consultables auprès de leur auteur.</div>
-      </div>
-    </section>
-
-    <section class="exam-section" id="methode">
-      <div class="container">
-        <div class="section-label">Méthode de présentation</div>
-        <h2>Structure conseillée pour chaque fiche</h2>
-        <p class="exam-lead">Chaque réalisation sera présentée de façon claire et homogène afin de faciliter la lecture par le jury.</p>
-        <div class="method-grid">
-          <article class="method-step"><b>ÉTAPE 01</b><h3>Contexte</h3><p>Organisation, environnement et besoin de départ.</p></article>
-          <article class="method-step"><b>ÉTAPE 02</b><h3>Analyse</h3><p>Problématique, contraintes et objectifs techniques.</p></article>
-          <article class="method-step"><b>ÉTAPE 03</b><h3>Mise en œuvre</h3><p>Outils utilisés, configurations et procédures appliquées.</p></article>
-          <article class="method-step"><b>ÉTAPE 04</b><h3>Validation</h3><p>Tests, résultats observés, limites et preuves.</p></article>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer><div class="container">© 2026 DJEDJE JEAN BRICE EMMANUEL · Portfolio personnel</div></footer>
-</body>
-</html>
+<body class="exam-reference">
+<header class="ref-header">
+<nav class="ref-nav">
+<a class="ref-brand" href="index.html">DJEDJE JEAN BRICE EMMANUEL <span>SIO SISR</span></a>
+<div class="ref-links">
+<a href="index.html">Accueil</a><a href="epreuve5.html">Épreuve E5</a><a href="epreuve6.html">Épreuve E6</a><a href="entreprise.html">Entreprise</a><a href="veille-technologique.html">Veille thématique</a>
+</div>
+<button class="mobile-toggle" id="menu-button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+</nav>
+<div class="ref-mobile" id="mobile-menu">
+<a href="index.html">Accueil</a><a href="epreuve5.html">Épreuve E5</a><a href="epreuve6.html">Épreuve E6</a><a href="entreprise.html">Entreprise</a><a href="veille-technologique.html">Veille thématique</a>
+</div>
+</header><main class="ref-wrap">
+<section class="intro-panel">
+<h1>Épreuve E6</h1>
+<p>L’épreuve E6 du BTS SIO SISR porte sur l’administration des systèmes et des réseaux. Elle permet de présenter des réalisations professionnelles, depuis l’analyse du besoin et la conception de la solution jusqu’à sa mise en œuvre, sa sécurisation et sa validation. Les situations présentées ci-dessous s’appuient sur le contexte de StadiumCompany.</p>
+<div class="objective"><h3>Objectifs de l’épreuve</h3><p>Cette épreuve met en évidence la capacité à concevoir et faire évoluer une infrastructure, déployer des services réseau, administrer les équipements et les comptes, assurer la disponibilité des services et appliquer les mesures de sécurité adaptées.</p></div>
+</section>
+<div class="download-panel"><p class="font-bold text-lg">Cahier des charges et cadrage des réalisations</p><p class="text-sm opacity-80">Documents de présentation associés aux deux réalisations E6</p></div>
+<h2 class="section-heading">Les réalisations en cours de formation</h2>
+<div class="project-grid"><article class="project-card"><div class="project-photo"><img src="https://raw.githubusercontent.com/ajay-muthukumar/portfolio-Ajay/main/Stadiumcompany.png.png" alt="StadiumCompany — Mise en œuvre d’une infrastructure réseau et système sécurisée pour le service restauration de StadiumCompany" loading="lazy"></div><div class="project-body"><span class="project-kicker">Réalisation n°1</span><h3>Mise en œuvre d’une infrastructure réseau et système sécurisée pour le service restauration de StadiumCompany</h3><p>Le service restauration modernise la prise de commande grâce à des tablettes sans fil. Le projet vise à sécuriser l’accès aux menus et au logiciel de caisse, à isoler les flux et à maintenir un fonctionnement fiable de l’infrastructure.</p><div class="tags"><span>Cisco</span><span>Active Directory</span><span>GPO</span><span>Wi-Fi</span></div><div class="project-links"><a href="cahiers-des-charges/e6-restauration-securisation.html">Consulter le cahier de cadrage →</a></div></div></article><article class="project-card"><div class="project-photo"><img src="https://raw.githubusercontent.com/ajay-muthukumar/portfolio-Ajay/main/Stadiumcompany.png.png" alt="StadiumCompany — Optimisation de la gestion de parc et de la disponibilité des services métier de StadiumCompany" loading="lazy"></div><div class="project-body"><span class="project-kicker">Réalisation n°2</span><h3>Optimisation de la gestion de parc et de la disponibilité des services métier de StadiumCompany</h3><p>Le suivi des terminaux de commande et des caisses nécessite un inventaire centralisé. La supervision des services et du réseau contribue à détecter les incidents et à préserver la continuité d’activité.</p><div class="tags"><span>Nagios</span><span>Active Directory</span><span>GLPI</span><span>Zimbra</span></div><div class="project-links"><a href="cahiers-des-charges/e6-parc-disponibilite.html">Consulter le cahier de cadrage →</a></div></div></article></div>
+</main><footer class="ref-footer"><p>© DJEDJE JEAN BRICE EMMANUEL — Portfolio BTS SIO SISR</p><p class="text-sm opacity-75">Session 2025–2026</p></footer>
+<script>
+const menuButton=document.getElementById('menu-button');const mobileMenu=document.getElementById('mobile-menu');
+menuButton?.addEventListener('click',()=>{mobileMenu.classList.toggle('open');const open=mobileMenu.classList.contains('open');menuButton.setAttribute('aria-expanded',String(open));menuButton.textContent=open?'✕':'☰';});
+if(window.feather) feather.replace();
+</script></body></html>
