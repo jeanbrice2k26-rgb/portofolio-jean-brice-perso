@@ -76,21 +76,21 @@ footer{padding:28px 0;background:#0b1620;border-top:1px solid var(--pf-line)}
  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 
-/* Accueil : nom très visible, avec retour à la ligne maîtrisé */
+/* Accueil : nom en très grand, avec retour à la ligne maîtrisé */
 .hero-showcase .hero-role {
-  max-width: 760px;
-  font-size: clamp(2.15rem, 4.7vw, 3.35rem) !important;
-  line-height: 1.08;
-  letter-spacing: .015em;
-  font-weight: 850 !important;
-  margin: 22px 0 16px !important;
+  max-width: 820px;
+  font-size: clamp(2.8rem, 6vw, 4.4rem) !important;
+  line-height: 1.04;
+  letter-spacing: .01em;
+  font-weight: 900 !important;
+  margin: 24px 0 18px !important;
   text-wrap: balance;
   overflow-wrap: anywhere;
 }
 @media (max-width: 700px) {
   .hero-showcase .hero-role {
     max-width: 100%;
-    font-size: clamp(1.8rem, 8vw, 2.45rem) !important;
-    line-height: 1.12;
+    font-size: clamp(2.15rem, 9.5vw, 3rem) !important;
+    line-height: 1.08;
   }
 }
