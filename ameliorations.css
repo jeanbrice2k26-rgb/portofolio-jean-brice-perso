@@ -76,16 +76,21 @@ footer{padding:28px 0;background:#0b1620;border-top:1px solid var(--pf-line)}
  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 
-/* Accueil : mise en valeur du nom */
+/* Accueil : nom très visible, avec retour à la ligne maîtrisé */
 .hero-showcase .hero-role {
-  font-size: clamp(1.55rem, 3.2vw, 2.35rem) !important;
-  line-height: 1.15;
-  letter-spacing: .025em;
-  font-weight: 800 !important;
-  margin: 20px 0 12px !important;
+  max-width: 760px;
+  font-size: clamp(2.15rem, 4.7vw, 3.35rem) !important;
+  line-height: 1.08;
+  letter-spacing: .015em;
+  font-weight: 850 !important;
+  margin: 22px 0 16px !important;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
 }
 @media (max-width: 700px) {
   .hero-showcase .hero-role {
-    font-size: clamp(1.35rem, 6vw, 1.9rem) !important;
+    max-width: 100%;
+    font-size: clamp(1.8rem, 8vw, 2.45rem) !important;
+    line-height: 1.12;
   }
 }
