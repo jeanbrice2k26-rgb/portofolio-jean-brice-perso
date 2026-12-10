@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Veille sur les fondements de l'intelligence artificielle et son utilisation en cybersécurité.">
+  <title>Veille technologique | DJEDJE JEAN BRICE EMMANUEL</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .watch-intro{max-width:980px;margin:18px auto 30px;color:#d3dbea;font-size:1.05rem;line-height:1.75}
+    .watch-block{margin:30px auto 44px;padding:26px;border:1px solid #ffffff2b;border-radius:16px;background:linear-gradient(145deg,#ffffff12,#0d1b34)}
+    .watch-block h2{margin:0 0 12px;color:#f0d58b}
+    .watch-block p{color:#d3dbea;line-height:1.75}
+    .watch-theme{margin:40px auto 52px}
+    .watch-theme-head{border-left:5px solid #d4ad55;padding:5px 0 5px 18px;margin-bottom:18px}
+    .watch-theme-head h2{margin:0 0 8px;color:#f3f6fc}
+    .watch-theme-head p{margin:0;color:#d3dbea;line-height:1.7}
+    .watch-card{max-width:900px;margin:18px auto;padding:25px;border:1px solid #ffffff30;border-radius:16px;background:#f8faff;color:#253247;box-shadow:0 12px 30px #02081735}
+    .watch-card h3{margin:0 0 12px;color:#174b9b;font-size:1.25rem}
+    .watch-card p{color:#4d596b;line-height:1.7;margin:10px 0}
+    .watch-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-bottom:14px}
+    .watch-tag{display:inline-block;background:#e8f0ff;color:#18549a;border-radius:20px;padding:6px 12px;font-size:.8rem;font-weight:700}
+    .watch-date{font-size:.82rem;color:#68758a}
+    .watch-source{display:inline-block;margin-top:12px;padding:10px 15px;border-radius:8px;background:#1759a7;color:white;font-weight:700;text-decoration:none}
+    .watch-source:hover{background:#0e407e}
+    .watch-tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin:22px 0}
+    .watch-tool{display:block;padding:18px;border:1px solid #ffffff30;border-radius:13px;background:#f8faff;text-decoration:none;color:#253247}
+    .watch-tool strong{display:block;color:#174b9b;margin-bottom:7px}
+    .watch-tool span{font-size:.9rem;color:#536176;line-height:1.55}
+
+    .watch-topic-image{display:block;width:100%;max-width:760px;height:auto;max-height:360px;object-fit:cover;margin:18px auto 20px;border-radius:13px;border:1px solid #9bb7d866;box-shadow:0 12px 28px #02081745}
+    .watch-topic-image-caption{text-align:center;font-size:.88rem;color:#66758a;margin:-10px auto 18px;line-height:1.5}
+    .watch-intro-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px auto 30px;align-items:stretch}
+    .watch-intro-grid .watch-block{margin:0;height:100%;padding:20px 22px}
+    .watch-intro-grid .watch-block p{margin-bottom:0}
+    .watch-subthemes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 30px;align-items:stretch}
+    .watch-card{max-width:none;min-width:0;margin:0;padding:15px}
+    .watch-card h3{margin-bottom:7px;font-size:1.08rem;line-height:1.3}
+    .watch-card p{line-height:1.5;margin:8px 0}
+    .watch-card .watch-topic-image{display:block;width:100%;max-width:100%;height:112px;max-height:112px;object-fit:cover;margin:10px auto;border-radius:9px}
+    .watch-card .watch-topic-image-caption{margin:-4px auto 10px}
+    .watch-summary{padding:10px 12px;border-radius:9px;background:#e8f0ff;color:#253247;margin:10px 0}
+    .watch-summary strong{color:#174b9b}
+    .watch-card .watch-source{margin-top:8px;padding:9px 12px;font-size:.9rem}
+    .watch-summary ul{margin:7px 0 9px;padding-left:19px;color:#34445b;line-height:1.45}
+    .watch-summary li{margin:3px 0}
+    .watch-summary strong{display:inline-block;margin-top:2px}
+    @media(max-width:900px){.watch-subthemes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:760px){.watch-intro-grid,.watch-subthemes{grid-template-columns:1fr}}
+    @media(max-width:600px){.watch-topic-image{height:150px;max-height:150px;margin:10px auto 12px}}
+    .watch-note{font-size:.88rem;color:#c5d0e0;line-height:1.6;margin-top:20px}
+    .back-home-wrap{text-align:center;margin:42px auto 10px}
+    .back-home{display:inline-block;padding:13px 24px;border-radius:999px;background:#d4ad55;color:#10213d;font-weight:750;text-decoration:none;transition:transform .2s,background .2s}
+    .back-home:hover{transform:translateY(-3px);background:#f0d58b}
+    @media(max-width:600px){.watch-block,.watch-card{padding:19px}.watch-theme{margin:30px auto 40px}}
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container" aria-label="Navigation principale">
+      <a class="brand" href="index.html">DJEDJE JEAN BRICE EMMANUEL <span>BTS SIO SISR</span></a>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="epreuve5.html">Épreuve 5</a></li>
+        <li><a href="epreuve6.html">Épreuve 6</a></li>
+        <li><a href="entreprise.html">Entreprise</a></li>
+        <li><a href="veille-technologique.html" aria-current="page">Veille technologique</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <div class="section-label">BTS SIO · option SISR</div>
+        <h1>Veille technologique</h1>
+        <p class="watch-intro">Cette veille présente deux thématiques liées à l’intelligence artificielle : les technologies qui permettent de faire fonctionner les systèmes d’IA et leur utilisation pour renforcer la cybersécurité. Chaque thématique présente des sujets précis, illustrés et accompagnés de ressources documentaires.</p>
+
+        <div class="watch-intro-grid">
+          <section class="watch-block" id="presentation-thematiques">
+            <h2>Présentation des thématiques</h2>
+            <p>Cette veille porte sur les technologies qui font fonctionner l’IA et sur son utilisation pour protéger les systèmes informatiques.</p>
+          </section>
+          <section class="watch-block" id="methode-consultation">
+            <h2>Méthode de consultation</h2>
+            <p>Je consulte des sources spécialisées et institutionnelles, vérifie les informations et leurs dates, puis j’en retiens les éléments essentiels.</p>
+          </section>
+        </div>
+
+        <section class="watch-theme" id="theme-1">
+          <div class="watch-theme-head">
+            <h2>Thématique 1 — Fondements et technologies de l’intelligence artificielle</h2>
+            <p>Cette thématique présente les éléments nécessaires au fonctionnement de l’IA : infrastructures, données et modèles informatiques.</p>
+          </div>
+          <div class="watch-subthemes">
+            <article class="watch-card">
+              <div class="watch-meta"><span class="watch-date">Consulté le 27 novembre 2026</span></div>
+              <h3>Technologie et infrastructure</h3>
+              <img class="watch-topic-image" src="photo-technologie-infrastructure.png" alt="Illustration : Technologie et infrastructure" loading="lazy">
+              <p class="watch-topic-image-caption">Technologie et infrastructure</p>
+              <p>Serveurs, GPU et réseaux fournissent la puissance nécessaire aux systèmes d’IA.</p>
+              <div class="watch-summary"><strong>Infrastructure</strong><ul><li>Serveurs et centres de données</li><li>GPU et puissance de calcul</li><li>Cloud et réseaux</li></ul><strong>Conclusion :</strong> Serveurs, GPU et réseaux fournissent la puissance nécessaire aux systèmes d’IA.</div>
+              <a class="watch-source" href="https://www.ibm.com/think/topics/ai-infrastructure" target="_blank" rel="noopener noreferrer">Source : IBM — AI infrastructure ↗</a>
+            </article>
+            <article class="watch-card">
+              <div class="watch-meta"><span class="watch-date">Consulté le 27 novembre 2026</span></div>
+              <h3>Données et préparation des données</h3>
+              <img class="watch-topic-image" src="photo-preparation-donnees.jpg" alt="Illustration : Données et préparation des données" loading="lazy">
+              <p class="watch-topic-image-caption">Données et préparation des données</p>
+              <p>Une IA apprend à partir des données : leur qualité influence ses résultats.</p>
+              <div class="watch-summary"><strong>Préparation des données</strong><ul><li>Collecte et tri des données</li><li>Nettoyage et organisation</li><li>Qualité et fiabilité</li></ul><strong>Conclusion :</strong> Une IA apprend à partir des données : leur qualité influence ses résultats.</div>
+              <a class="watch-source" href="https://cloud.google.com/learn/what-is-data-preprocessing" target="_blank" rel="noopener noreferrer">Source : Google Cloud — Data preprocessing ↗</a>
+            </article>
+            <article class="watch-card">
+              <div class="watch-meta"><span class="watch-date">Consulté le 27 novembre 2026</span></div>
+              <h3>Entraînement et déploiement des modèles</h3>
+              <img class="watch-topic-image" src="photo-entrainement-modeles.jpg" alt="Illustration : Entraînement et déploiement des modèles" loading="lazy">
+              <p class="watch-topic-image-caption">Entraînement et déploiement des modèles</p>
+              <p>Le modèle apprend à partir d’exemples, puis il est déployé pour être utilisé.</p>
+              <div class="watch-summary"><strong>Cycle du modèle</strong><ul><li>Entraînement du modèle</li><li>Tests et validation</li><li>Déploiement et suivi</li></ul><strong>Conclusion :</strong> Le modèle apprend à partir d’exemples, puis il est déployé pour être utilisé.</div>
+              <a class="watch-source" href="https://www.ibm.com/think/topics/machine-learning" target="_blank" rel="noopener noreferrer">Source : IBM — Machine learning ↗</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="watch-theme" id="theme-2">
+          <div class="watch-theme-head">
+            <h2>Thématique 2 — Intelligence artificielle et cybersécurité</h2>
+            <p>Cette thématique explique comment l’IA aide à repérer les menaces et à améliorer la surveillance des systèmes informatiques.</p>
+          </div>
+          <div class="watch-subthemes">
+            <article class="watch-card">
+              <div class="watch-meta"><span class="watch-date">Consulté le 27 novembre 2026</span></div>
+              <h3>IA pour la surveillance et l’analyse</h3>
+              <img class="watch-topic-image" src="photo-ia-surveillance-analyse.png" alt="Illustration : IA pour la surveillance et l’analyse" loading="lazy">
+              <p class="watch-topic-image-caption">IA pour la surveillance et l’analyse</p>
+              <p>L’IA analyse les journaux et le trafic réseau pour repérer les activités inhabituelles.</p>
+              <div class="watch-summary"><strong>Surveillance intelligente</strong><ul><li>Collecte des événements</li><li>Analyse du trafic et des journaux</li><li>Repérage des anomalies</li></ul><strong>Conclusion :</strong> L’IA analyse les journaux et le trafic réseau pour repérer les activités inhabituelles.</div>
+              <a class="watch-source" href="https://www.microsoft.com/en-us/security/business/security-101/what-is-cybersecurity-analytics" target="_blank" rel="noopener noreferrer">Source : Microsoft Security — Cybersecurity analytics ↗</a>
+            </article>
+            <article class="watch-card">
+              <div class="watch-meta"><span class="watch-date">Consulté le 27 novembre 2026</span></div>
+              <h3>Détection des menaces et des anomalies</h3>
+              <img class="watch-topic-image" src="photo-detection-menaces.jpg" alt="Illustration : Détection des menaces et des anomalies" loading="lazy">
+              <p class="watch-topic-image-caption">Détection des menaces et des anomalies</p>
+              <p>L’IA compare les activités au fonctionnement habituel pour signaler les comportements suspects.</p>
+              <div class="watch-summary"><strong>Détection des menaces</strong><ul><li>Observation des connexions</li><li>Identification des écarts</li><li>Signalement des menaces</li></ul><strong>Conclusion :</strong> L’IA compare les activités au fonctionnement habituel pour signaler les comportements suspects.</div>
+              <a class="watch-source" href="https://www.ibm.com/think/topics/threat-detection" target="_blank" rel="noopener noreferrer">Source : IBM — Threat detection ↗</a>
+            </article>
+            <article class="watch-card">
+              <div class="watch-meta"><span class="watch-date">Consulté le 27 novembre 2026</span></div>
+              <h3>Réponse aux incidents et automatisation</h3>
+              <img class="watch-topic-image" src="photo-reponse-incidents.jpg" alt="Illustration : Réponse aux incidents et automatisation" loading="lazy">
+              <p class="watch-topic-image-caption">Réponse aux incidents et automatisation</p>
+              <p>L’IA aide à classer les alertes et à accélérer les premières actions de sécurité.</p>
+              <div class="watch-summary"><strong>Gestion des incidents</strong><ul><li>Tri et priorité des alertes</li><li>Aide à l’analyse</li><li>Actions automatisées et contrôlées</li></ul><strong>Conclusion :</strong> L’IA aide à classer les alertes et à accélérer les premières actions de sécurité.</div>
+              <a class="watch-source" href="https://learn.microsoft.com/en-us/azure/sentinel/automation/automation" target="_blank" rel="noopener noreferrer">Source : Microsoft Learn — Security automation ↗</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="watch-block" id="outils">
+          <h2>Sources documentaires et outils de veille</h2>
+          <p>Quatre ressources pour suivre l’actualité, les alertes et les évolutions de l’IA et de la cybersécurité.</p>
+          <div class="watch-tools">
+            <a class="watch-tool" href="https://news.google.com/" target="_blank" rel="noopener noreferrer"><strong>Google Actualités</strong><span>Suivre les actualités récentes avec des recherches par mots-clés.</span></a>
+            <a class="watch-tool" href="https://www.cert.ssi.gouv.fr/" target="_blank" rel="noopener noreferrer"><strong>CERT-FR</strong><span>Consulter les alertes et avis officiels sur les vulnérabilités et menaces informatiques.</span></a>
+            <a class="watch-tool" href="https://www.cnil.fr/" target="_blank" rel="noopener noreferrer"><strong>CNIL</strong><span>Suivre les enjeux liés aux données personnelles et aux usages de l’intelligence artificielle.</span></a>
+            <a class="watch-tool" href="https://www.nist.gov/artificial-intelligence" target="_blank" rel="noopener noreferrer"><strong>NIST</strong><span>Consulter des publications et repères sur les technologies et les risques de l’IA.</span></a>
+          </div>
+          <p class="watch-note">Les dates affichées correspondent à la date de consultation des ressources. Elles ne désignent pas la date de prise de vue d’une image ni la date de publication des articles. Chaque lien renvoie directement vers une ressource consacrée au sujet présenté.</p>
+        </section>
+
+        <div class="back-home-wrap">
+          <a class="back-home" href="index.html">Retour à l’accueil</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container">© 2026 DJEDJE JEAN BRICE EMMANUEL · Portfolio BTS SIO SISR</div></footer>
+</body>
+</html>

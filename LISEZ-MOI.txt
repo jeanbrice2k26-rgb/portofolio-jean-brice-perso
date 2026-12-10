@@ -1,0 +1,6 @@
+﻿PORTFOLIO DJEDJE JEAN BRICE EMMANUEL
+
+Ouvre index.html pour consulter l’accueil. Les coordonnées sont regroupées en bas de la page d’accueil.
+Chaque rubrique du BTS possède sa propre page. Ouvre le dossier dans VS Code pour modifier le site.
+
+La photo de profil de la page d’accueil bénéficie d’une animation douce. Au survol, elle se met en pause et s’agrandit légèrement.
