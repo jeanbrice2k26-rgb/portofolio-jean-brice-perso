@@ -75,3 +75,17 @@ footer{padding:28px 0;background:#0b1620;border-top:1px solid var(--pf-line)}
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+/* Accueil : mise en valeur du nom */
+.hero-showcase .hero-role {
+  font-size: clamp(1.55rem, 3.2vw, 2.35rem) !important;
+  line-height: 1.15;
+  letter-spacing: .025em;
+  font-weight: 800 !important;
+  margin: 20px 0 12px !important;
+}
+@media (max-width: 700px) {
+  .hero-showcase .hero-role {
+    font-size: clamp(1.35rem, 6vw, 1.9rem) !important;
+  }
+}
