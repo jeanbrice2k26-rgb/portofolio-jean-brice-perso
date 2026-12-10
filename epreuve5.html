@@ -47,7 +47,16 @@
     .exam-card-custom small{display:inline-flex;align-self:flex-start;margin-top:auto;padding-top:18px;color:#52796f;font-weight:750}
     .exam-note{margin-top:24px;padding:17px 20px;border-left:4px solid #b08d57;border-radius:9px;background:#efe5d4;color:#4e514f}
     .exam-note strong{color:#26364a}
-    @media(max-width:850px){.exam-intro-grid{grid-template-columns:1fr}.exam-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    .case-group-title{margin:38px 0 0;color:#26364a;font-size:1.25rem;font-weight:800}
+    .exam-cards{align-items:stretch}
+    .exam-card-custom{min-height:290px;gap:12px}
+    .exam-card-custom .exam-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:2px}
+    .exam-card-custom .exam-tags span{padding:5px 9px;border-radius:999px;background:#e8ddc8;color:#26364a;font-size:.75rem;font-weight:700}
+    .case-link{display:inline-flex;align-self:flex-start;margin-top:auto;padding-top:8px;color:#52796f;font-weight:800;text-decoration:none}
+    .case-link:hover{text-decoration:underline}
+    @media(max-width:850px){.exam-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:600px){.exam-cards{grid-template-columns:1fr}}
+    @media(max-width:850px){.exam-intro-grid{grid-template-columns:1fr}}
     @media(max-width:600px){.exam-hero{padding:54px 0 46px}.exam-section{padding:48px 0}.exam-cards{grid-template-columns:1fr}.pdf-viewer{height:540px}.pdf-head,.pdf-foot{align-items:flex-start;flex-direction:column}.exam-panel{padding:21px}}
   </style>
 </head>
@@ -120,30 +129,94 @@
 
     <section class="exam-section" id="realisations">
       <div class="container">
-        <div class="section-label">Organisation du portfolio</div>
-        <h2>Domaines de réalisation à présenter</h2>
-        <p class="exam-lead">Les cartes ci-dessous structurent les futures fiches E5. Elles servent de repères de présentation et ne décrivent pas des missions déjà réalisées.</p>
+        <div class="section-label">Réalisations consultées</div>
+        <h2>Exemples de réalisations présentées dans le portfolio de référence</h2>
+        <p class="exam-lead">Cette sélection reprend les projets visibles dans le portfolio de l'étudiant de deuxième année afin de montrer le niveau de détail attendu pour décrire une réalisation : contexte, besoin, environnement technique et objectifs.</p>
+        <div class="exam-note"><strong>Attribution :</strong> les réalisations détaillées ci-dessous sont celles d'Ajay Muthu Kumar. Elles sont présentées comme exemples externes de référence et ne sont pas déclarées comme des travaux personnels de DJEDJE JEAN BRICE EMMANUEL.</div>
+
+        <h3 class="case-group-title">Travaux pratiques et projets techniques</h3>
         <div class="exam-cards">
           <article class="exam-card-custom">
-            <div class="exam-card-icon" aria-hidden="true">01</div>
-            <h3>Assistance et accompagnement des utilisateurs</h3>
-            <p>Présenter le contexte de la demande, l'utilisateur concerné, les étapes de prise en charge et la solution apportée.</p>
-            <small>Fiche à compléter avec une situation réelle</small>
+            <div class="exam-card-icon">01</div>
+            <h3>Configuration et routage réseau sous Linux</h3>
+            <p>Mise en place d'une infrastructure virtuelle avec un routeur Debian et deux clients, Windows 10 et Debian graphique. Le réseau est séparé en deux LAN interconnectés par le routeur central.</p>
+            <p><strong>Travaux décrits :</strong> configuration des interfaces, DHCP avec réservation d'adresses MAC, routage entre sous-réseaux et NAT pour l'accès à Internet.</p>
+            <div class="exam-tags"><span>Debian 12</span><span>Windows 10</span><span>DHCP</span><span>NAT</span><span>VMware</span></div>
+            <a class="case-link" href="https://ajay-muthukumar.github.io/portfolio-Ajay/topologie.html" target="_blank" rel="noopener">Consulter la réalisation source ↗</a>
           </article>
           <article class="exam-card-custom">
-            <div class="exam-card-icon" aria-hidden="true">02</div>
-            <h3>Gestion et résolution des incidents</h3>
-            <p>Décrire le dysfonctionnement, la méthode de diagnostic, les actions menées et les vérifications effectuées.</p>
-            <small>Fiche à compléter avec une situation réelle</small>
+            <div class="exam-card-icon">02</div>
+            <h3>Haute disponibilité et répartition de charge</h3>
+            <p>Déploiement décrit d'une solution de continuité de service Web reposant sur HAProxy pour répartir le trafic et Heartbeat pour assurer le basculement automatique en cas d'indisponibilité.</p>
+            <p><strong>Points abordés :</strong> équilibrage de charge, proxy inverse, règles ACL, surveillance et maintien de la disponibilité.</p>
+            <div class="exam-tags"><span>Debian 12</span><span>HAProxy</span><span>Heartbeat</span><span>Load balancing</span></div>
+            <a class="case-link" href="https://ajay-muthukumar.github.io/portfolio-Ajay/Haproxy.html" target="_blank" rel="noopener">Consulter la réalisation source ↗</a>
           </article>
           <article class="exam-card-custom">
-            <div class="exam-card-icon" aria-hidden="true">03</div>
-            <h3>Mise à disposition de services informatiques</h3>
-            <p>Expliquer le besoin, la préparation du service, les consignes communiquées et les éléments permettant de valider sa disponibilité.</p>
-            <small>Fiche à compléter avec une situation réelle</small>
+            <div class="exam-card-icon">03</div>
+            <h3>Gestion de parc et assistance avec GLPI</h3>
+            <p>Présentation d'un déploiement de GLPI pour centraliser l'inventaire des équipements, le suivi des logiciels et licences ainsi que la gestion des demandes et incidents utilisateurs.</p>
+            <p><strong>Fonctions décrites :</strong> tickets, affectation, priorités, suivi des contrats, tableaux de bord et gestion des rôles.</p>
+            <div class="exam-tags"><span>GLPI</span><span>Debian</span><span>Windows Server 2019</span><span>VMware</span></div>
+            <a class="case-link" href="https://ajay-muthukumar.github.io/portfolio-Ajay/Glpi.html" target="_blank" rel="noopener">Consulter la réalisation source ↗</a>
+          </article>
+          <article class="exam-card-custom">
+            <div class="exam-card-icon">04</div>
+            <h3>Supervision avec Nagios Core</h3>
+            <p>Utilisation présentée d'un outil de supervision open source destiné à surveiller les serveurs, les équipements réseau et les applications, puis à signaler les anomalies détectées.</p>
+            <p><strong>Objectif :</strong> améliorer la visibilité sur l'état des services et faciliter la détection des incidents.</p>
+            <div class="exam-tags"><span>Nagios Core</span><span>SNMP</span><span>Debian</span><span>Supervision</span></div>
+            <a class="case-link" href="https://ajay-muthukumar.github.io/portfolio-Ajay/projets.html" target="_blank" rel="noopener">Voir la présentation source ↗</a>
           </article>
         </div>
-        <div class="exam-note"><strong>À retenir :</strong> les fiches détaillées seront ajoutées à partir de tes propres situations et des preuves correspondantes. Aucun projet ou résultat n'est inventé dans cette page.</div>
+
+        <h3 class="case-group-title">Missions d'infrastructure en environnement StadiumCompany</h3>
+        <div class="exam-cards">
+          <article class="exam-card-custom">
+            <div class="exam-card-icon">05</div>
+            <h3>Restructuration de l'infrastructure réseau</h3>
+            <p>Mission décrite autour de la mise en place d'une infrastructure segmentée en VLAN, avec gestion des commutateurs par VTP et routage inter-VLAN et statique pour assurer la connectivité entre les réseaux.</p>
+            <div class="exam-tags"><span>Cisco</span><span>VLAN</span><span>VTP</span><span>VLSM</span><span>Packet Tracer</span></div>
+            <a class="case-link" href="https://ajay-muthukumar.github.io/portfolio-Ajay/projets.html" target="_blank" rel="noopener">Voir la mission dans le portfolio source ↗</a>
+          </article>
+          <article class="exam-card-custom">
+            <div class="exam-card-icon">06</div>
+            <h3>Infrastructure virtuelle et services d'entreprise</h3>
+            <p>Mission décrite autour d'un environnement VMware intégrant Active Directory pour l'administration centralisée, des services DNS primaire et secondaire, DHCP avec mécanisme de basculement et RSync pour la synchronisation de fichiers.</p>
+            <div class="exam-tags"><span>VMware</span><span>Active Directory</span><span>DNS</span><span>DHCP Failover</span><span>RSync</span></div>
+            <a class="case-link" href="https://ajay-muthukumar.github.io/portfolio-Ajay/projets.html" target="_blank" rel="noopener">Voir la mission dans le portfolio source ↗</a>
+          </article>
+          <article class="exam-card-custom">
+            <div class="exam-card-icon">07</div>
+            <h3>Administration sécurisée et interconnexion de sites</h3>
+            <p>Mission décrite autour de la sécurisation des communications entre plusieurs sites (stade, billetterie et boutique) par un VPN IPsec site à site, avec administration des routeurs Cisco et accès SSH.</p>
+            <div class="exam-tags"><span>VPN IPsec</span><span>Cisco</span><span>SSH</span><span>Sécurité réseau</span></div>
+            <a class="case-link" href="https://ajay-muthukumar.github.io/portfolio-Ajay/projets.html" target="_blank" rel="noopener">Voir la mission dans le portfolio source ↗</a>
+          </article>
+        </div>
+
+        <h3 class="case-group-title">Exemples de missions en milieu professionnel</h3>
+        <div class="exam-cards">
+          <article class="exam-card-custom">
+            <div class="exam-card-icon">08</div>
+            <h3>Création des accès utilisateurs</h3>
+            <p>Procédure décrite pour préparer l'arrivée d'un collaborateur et vérifier la disponibilité des comptes, droits et licences nécessaires selon son profil professionnel.</p>
+            <div class="exam-tags"><span>Windows</span><span>Active Directory</span><span>Microsoft 365</span><span>Gestion des accès</span></div>
+          </article>
+          <article class="exam-card-custom">
+            <div class="exam-card-icon">09</div>
+            <h3>Gestion et commande de tablettes</h3>
+            <p>Organisation de la commande et de l'attribution de tablettes aux techniciens et responsables d'agence, avec prise en compte de leur restitution lorsque les besoins évoluent.</p>
+            <div class="exam-tags"><span>Gestion de parc</span><span>JIRA</span><span>Power BI</span><span>Suivi matériel</span></div>
+          </article>
+          <article class="exam-card-custom">
+            <div class="exam-card-icon">10</div>
+            <h3>Sensibilisation aux risques de cybersécurité</h3>
+            <p>Supports de sensibilisation présentés sur les risques liés aux supports amovibles inconnus et aux tentatives de phishing, avec rappel des bons réflexes de vigilance et de signalement.</p>
+            <div class="exam-tags"><span>Cybersécurité</span><span>Phishing</span><span>Sensibilisation</span></div>
+          </article>
+        </div>
+        <div class="exam-note"><strong>Important :</strong> ces contenus servent de références pour comprendre comment présenter des missions et des travaux techniques. Ils restent attribués à leur auteur d'origine et ne remplacent pas les réalisations personnelles à justifier dans le dossier d'examen.</div>
       </div>
     </section>
   </main>
