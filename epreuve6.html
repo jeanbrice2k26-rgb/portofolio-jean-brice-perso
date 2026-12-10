@@ -49,6 +49,15 @@
     .method-step p{margin:0;color:#5d625f;font-size:.87rem}
     .exam-note{margin-top:24px;padding:17px 20px;border-left:4px solid #b08d57;border-radius:9px;background:#efe5d4;color:#4e514f}
     .exam-note strong{color:#26364a}
+    .exam-card-custom{gap:12px}
+    .exam-card-custom .exam-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:3px}
+    .exam-card-custom .exam-tags span{padding:5px 9px;border-radius:999px;background:#e8ddc8;color:#26364a;font-size:.75rem;font-weight:700}
+    .case-link{display:inline-flex;align-self:flex-start;margin-top:auto;padding-top:10px;color:#52796f;font-weight:800;text-decoration:none}
+    .case-link:hover{text-decoration:underline}
+    .exam-card-custom p+p{margin-top:0}
+    .exam-card-custom ul{margin:4px 0 0;padding-left:19px;color:#5d625f;font-size:.9rem}
+    .exam-card-custom li{padding:3px 0}
+    @media(max-width:600px){.exam-cards{grid-template-columns:1fr}}
     @media(max-width:850px){.exam-intro-grid{grid-template-columns:1fr}.method-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:600px){.exam-hero{padding:54px 0 46px}.exam-section{padding:48px 0}.exam-cards,.method-grid{grid-template-columns:1fr}.exam-panel,.exam-card-custom{padding:21px}}
   </style>
@@ -101,36 +110,41 @@
 
     <section class="exam-section alt" id="realisations">
       <div class="container">
-        <div class="section-label">Dossier de réalisations</div>
-        <h2>Réalisations professionnelles</h2>
-        <p class="exam-lead">Comme dans un dossier de présentation E6, cet espace est organisé en fiches distinctes. Les intitulés ci-dessous sont des emplacements de travail : ils seront remplacés ou précisés à partir de tes projets réellement réalisés.</p>
+        <div class="section-label">Réalisations consultées</div>
+        <h2>Deux réalisations E6 présentées dans le portfolio de référence</h2>
+        <p class="exam-lead">Les deux études de cas ci-dessous reprennent les projets E6 visibles dans le portfolio de l'étudiant de deuxième année. Elles détaillent les besoins, les solutions techniques et les objectifs de validation décrits dans ses fiches.</p>
+        <div class="exam-note"><strong>Attribution :</strong> ces deux réalisations ont été conçues et documentées par Ajay Muthu Kumar dans le cadre de son dossier StadiumCompany. Elles sont affichées ici comme exemples externes de référence, et non comme des réalisations personnelles de DJEDJE JEAN BRICE EMMANUEL.</div>
         <div class="exam-cards">
           <article class="exam-card-custom">
-            <div class="exam-card-top"><div class="exam-card-icon" aria-hidden="true">01</div><span class="exam-status">À renseigner</span></div>
-            <h3>Réalisation 1 · Infrastructure systèmes et réseaux</h3>
-            <p>Présenter une situation technique portant sur la mise en place, l'administration ou l'évolution d'une infrastructure informatique.</p>
+            <div class="exam-card-top"><div class="exam-card-icon">01</div><span class="exam-status">Étude de cas externe</span></div>
+            <h3>Mise en œuvre d'une infrastructure réseau et système sécurisée pour le service restauration de StadiumCompany</h3>
+            <p><strong>Contexte :</strong> le service restauration utilise des tablettes sans fil pour la prise de commande. L'infrastructure doit permettre l'accès aux menus et au logiciel de caisse tout en isolant les flux sensibles.</p>
+            <p><strong>Objectifs techniques :</strong> structurer les accès réseau, protéger les communications, encadrer les droits utilisateurs et contribuer à la conformité des flux de paiement avec les exigences PCI-DSS.</p>
             <ul>
-              <li>Contexte et besoin de l'organisation</li>
-              <li>Architecture et environnement technique</li>
-              <li>Étapes de configuration et tests</li>
-              <li>Résultats et preuves associées</li>
+              <li>Équipements réseau Cisco et réseau Wi-Fi (AIR-CAP3502I).</li>
+              <li>Gestion des comptes avec Active Directory.</li>
+              <li>Application de stratégies de sécurité par GPO.</li>
+              <li>Séparation des flux et contrôle des accès au service.</li>
             </ul>
-            <small>Fiche à compléter avec ton projet et tes preuves</small>
+            <div class="exam-tags"><span>Cisco</span><span>Active Directory</span><span>GPO</span><span>Wi-Fi</span><span>PCI-DSS</span></div>
+            <a class="case-link" href="https://github.com/ajay-muthukumar/portfolio-Ajay/blob/main/BTS_SIO_E6_R%C3%A9alisation_1%20-%20Ajay%20MUTHU%20KUMAR.pdf" target="_blank" rel="noopener">Consulter la fiche de réalisation originale ↗</a>
           </article>
           <article class="exam-card-custom">
-            <div class="exam-card-top"><div class="exam-card-icon" aria-hidden="true">02</div><span class="exam-status">À renseigner</span></div>
-            <h3>Réalisation 2 · Sécurisation et maintien des services</h3>
-            <p>Présenter une situation liée à la protection d'un service, à la gestion des accès, à la supervision ou au maintien en conditions opérationnelles.</p>
+            <div class="exam-card-top"><div class="exam-card-icon">02</div><span class="exam-status">Étude de cas externe</span></div>
+            <h3>Optimisation de la gestion de parc et de la disponibilité des services métier de StadiumCompany</h3>
+            <p><strong>Contexte :</strong> les terminaux de commande et les caisses (POS) doivent être inventoriés et suivis. La disponibilité du réseau Wi-Fi est importante pour assurer la continuité de l'activité du restaurant.</p>
+            <p><strong>Objectifs techniques :</strong> centraliser les informations du parc, suivre les équipements et détecter rapidement les incidents pouvant affecter les services métier.</p>
             <ul>
-              <li>Risque ou problématique identifiée</li>
-              <li>Mesures de sécurité retenues</li>
-              <li>Procédure et mise en œuvre</li>
-              <li>Vérifications et bilan technique</li>
+              <li>Gestion de parc et suivi des équipements avec GLPI.</li>
+              <li>Supervision de l'infrastructure et des services avec Nagios.</li>
+              <li>Gestion centralisée des comptes via Active Directory.</li>
+              <li>Prise en compte de la messagerie et des services Zimbra.</li>
             </ul>
-            <small>Fiche à compléter avec ton projet et tes preuves</small>
+            <div class="exam-tags"><span>Nagios</span><span>GLPI</span><span>Active Directory</span><span>Zimbra</span></div>
+            <a class="case-link" href="https://github.com/ajay-muthukumar/portfolio-Ajay/blob/main/BTS_SIO_E6_R%C3%A9alisation_2%20-%20Ajay%20MUTHU%20KUMAR.pdf" target="_blank" rel="noopener">Consulter la fiche de réalisation originale ↗</a>
           </article>
         </div>
-        <div class="exam-note"><strong>Important :</strong> les réalisations de l'étudiant de deuxième année servent uniquement de modèle d'organisation. Aucun projet, équipement, logiciel, résultat ou document lui appartenant n'est repris comme s'il s'agissait de ton travail.</div>
+        <div class="exam-note"><strong>Structure de lecture d'une réalisation :</strong> contexte et besoin, architecture technique, choix des solutions, étapes de mise en œuvre, tests de fonctionnement et preuves. Les fiches originales restent consultables auprès de leur auteur.</div>
       </div>
     </section>
 
