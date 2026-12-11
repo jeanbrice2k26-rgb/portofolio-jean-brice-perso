@@ -94,3 +94,15 @@ footer{padding:28px 0;background:#0b1620;border-top:1px solid var(--pf-line)}
     line-height: 1.08;
   }
 }
+
+
+/* CV PDF intégré à l'accueil */
+.cv-intro{max-width:760px;margin:0 auto 20px;text-align:center;color:var(--pf-muted)}
+.cv-pdf-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:22px 0 26px}
+.cv-pdf-actions .button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:700}
+.cv-pdf-actions .button-outline{color:var(--pf-champagne);border:1px solid var(--pf-gold);background:rgba(255,255,255,.04)}
+.cv-pdf-actions .button-outline:hover{background:rgba(198,163,106,.14)}
+.cv-pdf-frame{width:100%;height:min(1050px,110vw);min-height:620px;overflow:hidden;border:1px solid var(--pf-line);border-radius:16px;background:#fff;box-shadow:0 16px 38px rgba(0,0,0,.2)}
+.cv-pdf-frame iframe{display:block;width:100%;height:100%;border:0;background:#fff}
+.cv-note{text-align:center;color:var(--pf-muted);font-size:.9rem;margin-top:14px}
+@media(max-width:700px){.cv-pdf-frame{height:760px;min-height:520px}.cv-pdf-actions{flex-direction:column;align-items:stretch}.cv-pdf-actions .button{width:100%}}
