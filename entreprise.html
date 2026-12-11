@@ -1,32 +1,116 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio de DJEDJE JEAN BRICE EMMANUEL, étudiant en BTS SIO option SISR.">
-  <title>DJEDJE JEAN BRICE EMMANUEL | Entreprise</title>
+  <meta name="description" content="Présentation de l'entreprise d'accueil et de l'environnement professionnel de DJEDJE JEAN BRICE EMMANUEL, étudiant en BTS SIO SISR.">
+  <title>Entreprise | DJEDJE JEAN BRICE EMMANUEL</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="ameliorations.css">
+  <style>
+    .company-page{padding:42px 0 70px}
+    .company-intro{max-width:850px;margin:0 auto 34px;text-align:center}
+    .company-intro .section-label{margin-bottom:12px}
+    .company-intro h1{margin-bottom:14px}
+    .company-note{max-width:900px;margin:0 auto 34px;padding:16px 20px;border-left:4px solid #d5ad62;background:rgba(213,173,98,.10);border-radius:8px;line-height:1.65}
+    .company-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+    .company-block{padding:24px;height:100%}
+    .company-block h2{font-size:1.2rem;margin:0 0 12px}
+    .company-block p{line-height:1.7;margin:8px 0}
+    .company-field{padding:10px 0;border-bottom:1px solid rgba(120,130,145,.2);line-height:1.55}
+    .company-field:last-child{border-bottom:0}
+    .company-field strong{display:block;margin-bottom:3px}
+    .to-fill{color:#8b744b;font-style:italic}
+    .company-wide{grid-column:1/-1}
+    .company-list{padding-left:20px;line-height:1.8}
+    .company-end{margin-top:24px;padding:24px;text-align:center}
+    @media(max-width:700px){.company-grid{grid-template-columns:1fr}.company-wide{grid-column:auto}.company-block{padding:19px}}
+  </style>
 </head>
 <body>
   <header>
     <nav class="container" aria-label="Navigation principale">
       <a class="brand" href="index.html">DJEDJE JEAN BRICE EMMANUEL <span>BTS SIO SISR</span></a>
-      <ul>      <li><a href="index.html">Accueil</a><a href="apropos.html">À propos</a><a href="apropos.html">À propos</a></li><li><a href="apropos.html">À propos</a></li>
-      <li><a href="epreuve5.html">Épreuve 5</a></li>
-      <li><a href="epreuve6.html">Épreuve 6</a></li>
-      <li><a href="entreprise.html">Entreprise</a></li>
-      <li><a href="veille-technologique.html">Veille technologique</a></li>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="epreuve5.html">Épreuve 5</a></li>
+        <li><a href="epreuve6.html">Épreuve 6</a></li>
+        <li><a href="entreprise.html" aria-current="page">Entreprise</a></li>
+        <li><a href="veille-technologique.html">Veille technologique</a></li>
         <li><a href="linkedin.html">LinkedIn</a></li>
       </ul>
     </nav>
   </header>
-  <main>    <section><div class="container"><div class="section-label">Mon environnement professionnel</div><h1>Entreprise</h1><p class="intro">Présente ici ton entreprise d’accueil, son secteur d’activité et son organisation.</p><article class="card project"><h3>Présentation et missions</h3><p>Ajoute le nom de ton entreprise, ses activités principales, les services informatiques et les missions que tu y réalises.</p></article></div></section></main>
-  <footer><div class="container">© 2026 DJEDJE JEAN BRICE EMMANUEL · Portfolio personnel</div></footer>
+  <main class="company-page">
+    <div class="container">
+      <section class="company-intro">
+        <div class="section-label">Environnement professionnel · BTS SIO SISR</div>
+        <h1 class="section-title">Mon entreprise d'accueil</h1>
+        <p class="intro">Cette rubrique présentera l'entreprise dans laquelle j'effectue mon stage ou mon alternance, son organisation et les missions réalisées dans le cadre de ma formation.</p>
+      </section>
+
+      <div class="company-note">
+        <strong>Rubrique à compléter :</strong> les champs ci-dessous constituent une trame. Les éléments entre crochets seront remplacés lorsque les informations de l'entreprise seront disponibles. Aucune entreprise ni mission n'est renseignée à ce stade.
+      </div>
+
+      <section class="company-grid" aria-label="Fiche de présentation de l'entreprise">
+        <article class="card company-block">
+          <h2>1. Identification de l'entreprise</h2>
+          <div class="company-field"><strong>Nom de l'entreprise</strong><span class="to-fill">[À renseigner]</span></div>
+          <div class="company-field"><strong>Logo</strong><span class="to-fill">[Ajouter le logo si disponible et autorisé]</span></div>
+          <div class="company-field"><strong>Adresse / localisation</strong><span class="to-fill">[À renseigner]</span></div>
+          <div class="company-field"><strong>Site internet</strong><span class="to-fill">[Ajouter le lien si disponible]</span></div>
+          <div class="company-field"><strong>Dates du stage ou de l'alternance</strong><span class="to-fill">[Période à renseigner]</span></div>
+        </article>
+
+        <article class="card company-block">
+          <h2>2. Présentation de l'activité</h2>
+          <div class="company-field"><strong>Secteur d'activité</strong><span class="to-fill">[À renseigner]</span></div>
+          <div class="company-field"><strong>Activités principales</strong><span class="to-fill">[Décrire les produits ou services proposés]</span></div>
+          <div class="company-field"><strong>Type de clientèle / usagers</strong><span class="to-fill">[À renseigner]</span></div>
+          <div class="company-field"><strong>Historique et taille</strong><span class="to-fill">[Quelques repères utiles, si connus]</span></div>
+        </article>
+
+        <article class="card company-block">
+          <h2>3. Organisation et services</h2>
+          <div class="company-field"><strong>Organisation générale</strong><span class="to-fill">[Présenter les principaux services ou pôles]</span></div>
+          <div class="company-field"><strong>Service d'accueil</strong><span class="to-fill">[Nom et rôle du service dans lequel je travaille]</span></div>
+          <div class="company-field"><strong>Tuteur / maître de stage</strong><span class="to-fill">[Fonction du tuteur, avec son accord]</span></div>
+          <div class="company-field"><strong>Organigramme</strong><span class="to-fill">[Insérer un schéma simplifié si autorisé]</span></div>
+        </article>
+
+        <article class="card company-block">
+          <h2>4. Environnement informatique</h2>
+          <div class="company-field"><strong>Parc informatique</strong><span class="to-fill">[Postes, serveurs et équipements connus]</span></div>
+          <div class="company-field"><strong>Systèmes et réseaux</strong><span class="to-fill">[Environnement Windows / Linux, réseau, Wi-Fi…]</span></div>
+          <div class="company-field"><strong>Logiciels et outils</strong><span class="to-fill">[Applications et outils utilisés]</span></div>
+          <div class="company-field"><strong>Sécurité informatique</strong><span class="to-fill">[Mesures connues et communicables]</span></div>
+        </article>
+
+        <article class="card company-block company-wide">
+          <h2>5. Mes missions et activités réalisées</h2>
+          <p>Cette partie permettra de présenter les tâches réellement confiées pendant le stage ou l'alternance, en précisant leur objectif et les compétences mobilisées.</p>
+          <div class="company-field"><strong>Mission 1</strong><span class="to-fill">[Intitulé, contexte, travail réalisé et résultat]</span></div>
+          <div class="company-field"><strong>Mission 2</strong><span class="to-fill">[Intitulé, contexte, travail réalisé et résultat]</span></div>
+          <div class="company-field"><strong>Mission 3</strong><span class="to-fill">[Intitulé, contexte, travail réalisé et résultat]</span></div>
+          <div class="company-field"><strong>Outils et compétences mobilisés</strong><span class="to-fill">[Technologies, méthodes et compétences réellement utilisées]</span></div>
+        </article>
+
+        <article class="card company-block company-wide">
+          <h2>6. Bilan de l'expérience professionnelle</h2>
+          <div class="company-field"><strong>Compétences développées</strong><span class="to-fill">[Ce que cette expérience m'a permis d'apprendre]</span></div>
+          <div class="company-field"><strong>Difficultés rencontrées et solutions</strong><span class="to-fill">[Exemples concrets, sans divulguer d'informations confidentielles]</span></div>
+          <div class="company-field"><strong>Apports pour mon projet professionnel</strong><span class="to-fill">[Ce que je retiens pour la suite de mon parcours]</span></div>
+        </article>
+      </section>
+
+      <section class="card company-end">
+        <h2>Confidentialité</h2>
+        <p>Les informations, captures d'écran, noms de clients, données techniques et documents internes ne seront publiés qu'avec l'autorisation de l'entreprise. Les éléments sensibles seront anonymisés ou retirés.</p>
+      </section>
+    </div>
+  </main>
+  <footer><div class="container">© 2026 DJEDJE JEAN BRICE EMMANUEL · Portfolio BTS SIO SISR · <a href="linkedin.html">LinkedIn</a></div></footer>
 </body>
 </html>
-
-
-
-
-
